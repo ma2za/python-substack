@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.11.0
+
 ### Added
 
 - Text color and highlight marks (`textStyle` / `highlight`), settable via
@@ -41,6 +43,12 @@
 - Track the maintainer-approved release plan, project guidance, and release
   workflows so every clone retains the development roadmap.
 - Keep environment credentials and generated tool environments out of Git.
+
+### Dependencies
+
+- Update markdown-it-py to 4.3.0 and PyYAML to 6.0.4.
+- Update the optional MCP extra to FastMCP 4.1.8.
+- Refresh the dnspython and pytest versions in the lockfile.
 
 ## 0.10.0
 
