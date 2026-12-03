@@ -74,7 +74,7 @@ progress` and record the failure.
 | 0.9.0 | released, 2026-09-27 | Editor image preservation |
 | 0.9.1 | released, 2026-10-04 | Image-sync safety |
 | 0.10.0 | released, 2026-10-07 | Conflict-aware draft updates |
-| 0.11.0 | planned | Markdown fidelity contract |
+| 0.11.0 | in progress | Markdown formatting and local images |
 | 0.12.0 | planned | Authentication resilience |
 | 0.13.0 | planned | Safe draft lifecycle |
 | 0.14.0 | planned | CLI automation contract |
@@ -138,6 +138,13 @@ draft changes made after export.
   behavior, and the explicit override.
 
 ## 0.11.0: Markdown fidelity contract
+
+The 0.11.0 release candidate covers the merged Markdown formatting and local
+image improvements, the default draft filter fix, and dependency updates. The
+expanded fidelity fixture matrix below remains roadmap work.
+
+Candidate validation on 2026-12-03: 318 offline tests passed, eight live tests
+skipped with opt-ins unset, and 326 tests collected with strict markers.
 
 **Objective:** Make supported Markdown conversion deterministic and make every
 unsupported editor construct visible and safe.
