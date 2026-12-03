@@ -29,6 +29,9 @@
 - `Api.get_drafts()` now asks for drafts by default. Substack rejects the
   request with `400 Invalid value` when no filter is sent, so calling it
   without arguments always failed.
+- Local Markdown images now carry the real width, height, byte size, and
+  content type that Substack reports for the upload, instead of every image
+  being recorded as 1456x819 whatever its real shape.
 
 ### Development
 
