@@ -74,7 +74,7 @@ progress` and record the failure.
 | 0.9.0 | released, 2026-09-27 | Editor image preservation |
 | 0.9.1 | released, 2026-10-04 | Image-sync safety |
 | 0.10.0 | released, 2026-10-07 | Conflict-aware draft updates |
-| 0.11.0 | in progress | Markdown formatting and local images |
+| 0.11.0 | released, 2026-12-03 | Markdown formatting and local images |
 | 0.12.0 | planned | Authentication resilience |
 | 0.13.0 | planned | Safe draft lifecycle |
 | 0.14.0 | planned | CLI automation contract |
@@ -145,6 +145,17 @@ expanded fidelity fixture matrix below remains roadmap work.
 
 Candidate validation on 2026-12-03: 318 offline tests passed, eight live tests
 skipped with opt-ins unset, and 326 tests collected with strict markers.
+
+GitHub's Python 3.10–3.14 matrix and package checks passed on the tagged
+commit. The PyPI publish workflow succeeded, and fresh base and MCP installs
+of 0.11.0 passed the version, entry point, import, and dependency checks.
+The release snapshot recorded 185 GitHub stars, 34 forks, and 10,235 PyPI
+downloads over the preceding 30 days. GitHub's 14-day traffic data was
+unavailable to the integration.
+
+- [GitHub release](https://github.com/ma2za/python-substack/releases/tag/v0.11.0)
+- [Publish workflow](https://github.com/ma2za/python-substack/actions/runs/47087806396)
+- [PyPI package](https://pypi.org/project/python-substack/0.11.0/)
 
 **Objective:** Make supported Markdown conversion deterministic and make every
 unsupported editor construct visible and safe.
